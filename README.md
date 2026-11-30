@@ -1,5 +1,5 @@
 <h1 align="center">Olá 👋, sou Tamires</h1>
-<h3 align="center">Uma aprendiz desenvolvedora backend apaixonada pela programação</h3>
+<h3 align="center">Uma aprendiz desenvolvedora front-end apaixonada pela programação</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=tamieve&label=Profile%20views&color=0e75b6&style=flat" alt="tamieve" /> </p> <p align="left"
 
@@ -19,3 +19,5 @@
 <p> <img align="center" src="https://github-readme-stats.vercel.app/api?username=tamieve&show_icons=true&locale=en" alt="tamieve" /></p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=tamieve&" alt="tamieve" /></p>
+
+<p> <img align="center" src="https://chatgpt.com/s/m_6b0de776eb9c8191a07c885ad1c7bbd1.gif." alt="tamieve" /></p> 
