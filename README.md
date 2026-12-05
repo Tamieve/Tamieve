@@ -1,4 +1,4 @@
-<h2 data-importer="text" align="center">TAMIRES EVELIN<br>Viciada em chá e programação</h2>
+<h2 data-importer="text" align="center">TAMIRES EVELIN<br>DEV Frontend</h2>
 
 ###
 
